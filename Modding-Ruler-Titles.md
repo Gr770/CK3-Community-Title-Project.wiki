@@ -21,7 +21,8 @@
   
     culture_groups = { frankish } (which culture group(s) to apply this too
 
- 	governments = { feudal_government tribal_government }  (government types to apply this to)
+ 	governments = { feudal_government tribal_government }  (government types to apply this to) 
+         (#Note: City holdings takes republic_government type and Church holdings take theocratic_government type)
 
 	top_liege = no    (Checks if conditions should be based on top holder or not. Always add top_liege = no for this project.)
 
