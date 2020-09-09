@@ -16,7 +16,7 @@ The localization structure is mixture of various variable listed below
 * [culture] = name of culture or culture group
 * [religion] = name of the religion
 
-## Note: ruler_child flavourizations is only for landed princes, unlanded princes flavourizations are present in a different file
+#### Note: ruler_child flavourizations is only for landed princes, unlanded princes flavourizations are present in a different file
 ***
 
 ## Title Holder
