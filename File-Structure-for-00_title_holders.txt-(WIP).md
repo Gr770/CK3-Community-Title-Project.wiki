@@ -87,7 +87,7 @@ Base priority values based on tier of title/holding
 priority system
 
 
-barony  : 5
+barony  : 5 <\n>
 county  : 16
 duchy   : 25
 kingdom : 45
