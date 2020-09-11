@@ -85,14 +85,14 @@ The system follows a method of increasing the priority value based on the additi
 
 Base priority values based on tier of title/holding  
 
-barony  : 5 <\n>  
-county  : 16  
-duchy   : 25  
-kingdom : 45  
-empire  : 100  
+* barony  : 5 
+* county  : 16  
+* duchy   : 25  
+* kingdom : 45  
+* empire  : 100  
 
 Additions based on condition
-
+<pre><code>
 [government]    : priority + 1  
 [culture_group] : priority + 1  
 [culture]       : priority + 2   
@@ -103,7 +103,7 @@ Additions based on condition
                      (or)   
                   priority + 1 if <religion> is already specified   
 [independent]   : priority + 1   
-
+</code></pre> 
 For other conditions, like [only_holder],[special],[sex] etc. there are no changes to priority   
 
 #### Examples 
