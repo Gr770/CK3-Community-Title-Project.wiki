@@ -93,23 +93,23 @@ empire  : 100
 
 Additions based on condition
 
-<government>    : priority + 1  
-<culture_group> : priority + 1  
-<culture>       : priority + 2   
+[government]    : priority + 1  
+[culture_group] : priority + 1  
+[culture]       : priority + 2   
                      (or)    
                   priority + 1 if <culture_group> is already specified    
-<religion>      : priority + 1   
-<faith>         : priority + 2    
+[religion]      : priority + 1   
+[faith]         : priority + 2    
                      (or)   
                   priority + 1 if <religion> is already specified   
-<independent>   : priority + 1   
+[independent]   : priority + 1   
 
-For other conditions, like <only_holder>,<special>,<sex> etc. there are no changes to priority   
+For other conditions, like [only_holder],[special],[sex] etc. there are no changes to priority   
 
 #### Examples 
 
-baron_<government_type> : 6  
-baron_<government_type>_<culture_group> : 7  
+baron_[government_type] : 6  
+baron_[government_type]_[culture_group] : 7  
 baron_<government_type>_<culture_group>_<culture> : 8   
 baron_<government_type>_<culture> : 8    
 baron_<government_type>_<religions> : 7       
