@@ -107,14 +107,14 @@ Additions based on condition
 For other conditions, like [only_holder],[special],[sex] etc. there are no changes to priority   
 
 #### Examples 
-
+<pre><code>
 baron_[government_type] : 6  
 baron_[government_type]_[culture_group] : 7  
-baron_<government_type>_<culture_group>_<culture> : 8   
-baron_<government_type>_<culture> : 8    
-baron_<government_type>_<religions> : 7       
-baron_<government_type>_<religions>_<faith> : 8    
-baron_<government_type>_<faith> : 8
-baron_<government_type>_<independent> : 7  
-baron_<government_type>_<culture>_<faith>_<independent> : 12  
-
+baron_[government_type]_[culture_group]_[culture] : 8   
+baron_[government_type]_[culture] : 8    
+baron_[government_type]_[religions] : 7       
+baron_[government_type]_[religions]_<faith> : 8    
+baron_[government_type]_[faith] : 8
+baron_[government_type]_[independent] : 7  
+baron_[government_type]_[culture]_[faith]_[independent] : 12  
+</code></pre> 
