@@ -118,3 +118,15 @@ baron_[government_type]_[faith] : 8
 baron_[government_type]_[independent] : 7  
 baron_[government_type]_[culture]_[faith]_[independent] : 12  
 </code></pre> 
+
+The priority values for special titles is usually 300, it's used very sporadic and shouldn't be a problem
+
+
+***
+Outliers in Paradox Game Folder 
+
+* duke_feudal_female_hausan_independent
+* count_feudal_female_hausan_independent
+* count_feudal_male_norse
+* count_feudal_female_norse
+* county_feudal_norse
