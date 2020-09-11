@@ -79,43 +79,42 @@ This code block is valid even though skips over the culture and religion variabl
 
 ***
 ###Priority Allocation
-This system suggested here is a general guideline on how to give priority numbers to titles so that they don't clash with pre-existing paradox titles. They are a few outliers within the original game folder which can potentially upset this system. These are listed out at the end of this section.
+This system suggested here is a general guideline on how to give priority numbers to titles so that they don't clash with pre-existing paradox titles. They are a few outliers within the original game folder which can potentially upset this system. These are listed out at the end of this section.  
 
-The system follows a method of increasing the priority value based on the additional conditions assigned to it.
+The system follows a method of increasing the priority value based on the additional conditions assigned to it.  
 
-Base priority values based on tier of title/holding
-priority system
+Base priority values based on tier of title/holding  
 
-
-barony  : 5 <\n>
-county  : 16
-duchy   : 25
-kingdom : 45
-empire  : 100
+barony  : 5 <\n>  
+county  : 16  
+duchy   : 25  
+kingdom : 45  
+empire  : 100  
 
 Additions based on condition
 
-<government>    : priority + 1
-<culture_group> : priority + 1
-<culture>       : priority + 2 
-                     (or) 
-                  priority + 1 if <culture_group> is already specified 
-<religion>      : priority + 1
-<faith>         : priority + 2 
-                     (or) 
-                  priority + 1 if <religion> is already specified 
-<independent>   : priority + 1
+<government>    : priority + 1  
+<culture_group> : priority + 1  
+<culture>       : priority + 2   
+                     (or)    
+                  priority + 1 if <culture_group> is already specified    
+<religion>      : priority + 1   
+<faith>         : priority + 2    
+                     (or)   
+                  priority + 1 if <religion> is already specified   
+<independent>   : priority + 1   
 
-For other conditions, like <only_holder>,<special>,<sex> etc. there are no changes to priority
+For other conditions, like <only_holder>,<special>,<sex> etc. there are no changes to priority   
 
-####Examples
-baron_<government_type> : 6
-baron_<government_type>_<culture_group> : 7
-baron_<government_type>_<culture_group>_<culture> : 8
-baron_<government_type>_<culture> : 8
-baron_<government_type>_<religions> : 7
-baron_<government_type>_<religions>_<faith> : 8
+#### Examples 
+
+baron_<government_type> : 6  
+baron_<government_type>_<culture_group> : 7  
+baron_<government_type>_<culture_group>_<culture> : 8   
+baron_<government_type>_<culture> : 8    
+baron_<government_type>_<religions> : 7       
+baron_<government_type>_<religions>_<faith> : 8    
 baron_<government_type>_<faith> : 8
-baron_<government_type>_<independent> : 7
-baron_<government_type>_<culture>_<faith>_<independent> : 12
+baron_<government_type>_<independent> : 7  
+baron_<government_type>_<culture>_<faith>_<independent> : 12  
 
