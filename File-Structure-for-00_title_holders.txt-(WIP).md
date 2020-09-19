@@ -10,7 +10,7 @@ There are two types of flavourizations, one for the Title Holder and another for
 The localization structure is mixture of various variable listed below
 * [title] = baron, count, duke, king, emperor, title_prince
 * [tier] = barony, county, duchy, kingdom, empire
-* [special] = holder, ruler_child 
+* [special] = holder, ruler_child,queen_mother,councillor
 * [government] = feudal, republic, clan, tribal, theocratic, holy_order, mercenary
 * [sex] = male, female
 * [culture] = name of culture or culture group
