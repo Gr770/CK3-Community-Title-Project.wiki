@@ -30,7 +30,7 @@ Please follow these guidelines while contributing to our GitHub. If you have any
 
 ***
 ### Issues guidelines
-1. All bugs related issues are entered into the bug issue. Please do not close this Issue
+1. All bugs related issues are entered with the bug label. Please assign yourself to the issue if you intend to solve it.
 2. Provide proper titles and description along with appropriate labels for your issue.
 3. Issues can also be used to give suggestions or put forth ideas. 
 
