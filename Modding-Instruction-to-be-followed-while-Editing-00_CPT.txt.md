@@ -1,0 +1,156 @@
+## This page details the structure of the file used in the mod along with modding instructions for better compatibility and organisation.
+
+Description of the structure present in <b> _00_CPT.txt_ </b> file with examples
+
+Variables in '[  ]' bracket are to be filled out according to particulars of the flavourisation
+
+
+***
+The Paradox defined variables that can be assigned are listed below. Please keep in mind that only certain values, listed further down in the document can be assigned to these particular variables. 
+* **type**: gives the required scope for the game. Can be only `character` or `Title`. You cannot define flavorisations without this.
+* **tier**: tier level of the character or title.
+* **gender**: gender of the character.  
+* **special**: specifies special scopes/conditions for additional flavourisaiton options
+* **government**: the type of government the title or character has
+* **culture_groups**: culture group of the character/title
+* **cultures**: culture of the character/title
+* **religion**: religion of the character/title
+* **faith**: faith of the character/title
+* **only_ruler**: Decides whether to apply title only to holder and not his spouse. Can take values of `yes` or `no`
+* **only_independent**: Decides whether to apply title only to independent ruler (no liege). Can take values of `yes` or `no`
+* **top_liege**: Decides whether to Check conditions of culture and religion based on top_liege or current character/title. Can take values of `yes` or `no`
+* **priority**: Number to resolve clashes of similar definitions. The higher number takes prio over lower. A system for this is discussed further down.
+#### Note : variables can be skipped over if no conditions apply i.e, is generic type. Please be aware that non-specific/blanket definitions might cause performance issues.
+***
+There are two types of flavourizations, one for the Character and another for the Title.
+The localization structure is mixture of various values that can be assigned. These are listed below
+* [title] = baron, count, duke, king, emperor, title_prince(used for ruler child)
+* [tier] = unlanded, barony, county, duchy, kingdom, empire
+* [special] = holder, ruler_child, queen_mother, councillor, head_of_faith
+* [government] = feudal, republic, clan, tribal, theocratic, holy_order, mercenary
+* [gender] = male, female
+* [culture_group] = name of culture or culture group used
+* [culture] = name of culture used
+* [religion] = name of the religion used
+* [faith] = name of the faith used
+
+***
+
+## Character type
+<pre><code>
+[title]_[government]_[sex]_[culture_group]_[culture]_[religion]_[faith]_[independent] = {
+        type = character
+	gender = [gender]
+	special = [special]
+        tier = [tier] 
+	priority = based on various factors ( listed below )
+	top_liege = no
+	governments = { [government]_government }
+	culture_groups = { [culture_group] }
+        cultures = { [culture] }
+	religion = { [religion] }
+        faith = { [faith] }
+        only_independent = yes
+    }
+</code></pre>
+
+For example, 
+<pre><code>
+king_tribal_arabic_group_male = {
+	type = character
+	gender = male
+	special = holder
+	tier = kingdom
+	priority = 46
+	top_liege = no
+	governments = { tribal_government }
+        culture_group = { arabic_group }
+}
+</code></pre> 
+This code block is valid even though skips over the culture, religion and faith variables
+
+
+***
+## Title Tier
+<pre><code>
+[tier]_[government]_[culture_group]_[culture]_[religion]_[faith]_[independent] = {
+        type = title
+	tier = [tier] 
+	priority = based on various factors ( listed below )
+	top_liege = no
+	governments = { [government]_government }
+	culture_groups = { [culture_group] }
+        cultures = { [culture] }
+	religion = { [religion] }
+        faith = { [faith] }
+        only_independent = yes
+    }
+</code></pre>
+
+For example, 
+<pre><code>
+duchy_tribal_saxon = {
+	type = title
+	tier = duchy
+	top_liege = no
+	priority = 26
+	governments = { tribal_government }
+        cultures = { saxon }
+}
+</code></pre> 
+This code block is valid even though skips over the culture_group, faith and religion variables
+
+***
+### Priority Allocation
+This system suggested here is a general guideline on how to give priority numbers to titles so that they don't clash with pre-existing paradox titles. They are a few outliers within the original game folder which can potentially upset this system. These are listed out at the end of this section. 
+
+The system follows a method of increasing the priority value based on the additional conditions assigned to it.  
+
+Base priority values based on tier of title/holding  
+
+* barony  : 5 
+* county  : 16  
+* duchy   : 25  
+* kingdom : 45  
+* empire  : 100  
+
+Additions based on condition. These do not depend on the number of additions within that condition.
+<pre><code>
+[government]    : priority + 1  
+[culture_group] : priority + 1  
+[culture]       : priority + 2   
+                     (or)    
+                  priority + 1 if <culture_group> is already specified    
+[religion]      : priority + 1   
+[faith]         : priority + 2    
+                     (or)   
+                  priority + 1 if <religion> is already specified   
+[independent]   : priority + 1   
+</code></pre> 
+For other conditions, like [only_holder],[special],[gender] etc. there are no changes to priority   
+
+#### Examples 
+<pre><code>
+baron_[government_type] : 6  
+baron_[government_type]_[culture_group] : 7  
+baron_[government_type]_[culture_group]_[culture] : 8   
+baron_[government_type]_[culture] : 8    
+baron_[government_type]_[religions] : 7       
+baron_[government_type]_[religions]_<faith> : 8    
+baron_[government_type]_[faith] : 8
+baron_[government_type]_[independent] : 7  
+baron_[government_type]_[culture]_[faith]_[independent] : 12  
+</code></pre> 
+
+The priority values for special titles is usually 300, it's used very sporadic and shouldn't be a problem
+
+Please understand the priority is a very fickle system. There can be instances where an independent culture group definition can have the same as an cultures definition due to how the system works. This might cause problems. The above detailed system is just a guideline, please use your own judgement based on the system to make sure there are no errors.
+
+***
+Outliers in Paradox Game Folder 
+
+* duke_feudal_female_hausan_independent
+* count_feudal_female_hausan_independent
+* count_feudal_male_norse
+* count_feudal_female_norse
+* county_feudal_norse
