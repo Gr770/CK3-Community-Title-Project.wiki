@@ -34,6 +34,7 @@ The localization structure is mixture of various values that can be assigned. Th
 * [religion] = name of the religion used
 * [faith] = name of the faith used
 
+### Note: It is usually convention when defining cultures and faiths to skip over culture_group and religion as the culture/faith is unique anyway
 ***
 
 ## Character type
@@ -71,7 +72,7 @@ This code block is valid even though skips over the culture, religion and faith 
 
 
 ***
-## Title Tier
+## Title Type
 <pre><code>
 [tier]_[government]_[culture_group]_[culture]_[religion]_[faith]_[independent] = {
         type = title
@@ -136,7 +137,7 @@ baron_[government_type]_[culture_group] : 7
 baron_[government_type]_[culture_group]_[culture] : 8   
 baron_[government_type]_[culture] : 8    
 baron_[government_type]_[religions] : 7       
-baron_[government_type]_[religions]_<faith> : 8    
+baron_[government_type]_[religions]_[faith] : 8    
 baron_[government_type]_[faith] : 8
 baron_[government_type]_[independent] : 7  
 baron_[government_type]_[culture]_[faith]_[independent] : 12  
@@ -154,3 +155,75 @@ Outliers in Paradox Game Folder
 * count_feudal_male_norse
 * count_feudal_female_norse
 * county_feudal_norse
+
+***
+### Guidelines followed for Grouping of Cultures that share Titles
+
+There may be many instances where a title will be shared among culture that are usually in the same cultural groups. Rarely, it may even be shared across cultural group. This section outlines a system of naming conventions to be followed in those scenarios for compatibility reasons. These conventions are based on the priority system detailed above and assume you are following those guidelines
+
+There may three type of issues you may run into 
+
+* If there is only one repeating title shared among all of the <cultural group>, you just define it directly by the [cultural_group] name directly. Looks like this
+
+<pre><code>
+duchy_male_tribal_[culture_group] = {
+type = character
+tier = duchy
+gender = male
+government = { tribal_government }
+culture_groups = { [culture_group] }
+}
+</code></pre> 
+***
+* If there is only one repeating title shared among all of the <cultural group> except for a few cultures (lets say [culture_1] and [culture_2]). Then you can define the ,cultural_group> followed by the [culture_1> and [culture_2]. Following the priority system outlined above will make sure the [culture_1] and [culture_2] takes precedence over [culture_group]. This need not be restricted to 2 cultures and can be as many as you like.
+
+<pre><code>
+duchy_male_tribal_[culture_group] = {
+type = character
+tier = duchy
+gender = male
+government = { tribal_government }
+culture_groups = { [culture_group] }
+}
+
+duchy_male_tribal_[culture_1] = {
+type = character
+tier = duchy
+gender = male
+government = { tribal_government }
+cultures = { [culture_1] }
+}
+
+duchy_male_tribal_[culture_2] = {
+type = character
+tier = duchy
+gender = male
+government = { tribal_government }
+cultures = { [culture_2] }
+}
+</code></pre> 
+***
+* If there is more than repeating title shared among all of the <cultural group>. For example, [culture_1],[culture_2],[culture_3] share one title while [culture_4] and [culture_5] share another. Then you can define the new [cultural_group_1],[culture_group_2] where these can defined in comments for clarification. This need not be restricted to this, you can add individual cultures beyond this.
+
+<pre><code>
+### Comment [culture_group_1] is made up of [culture_1],[culture_2],[culture_3] 
+duchy_male_tribal_[culture_group_1] = {
+type = character
+tier = duchy
+gender = male
+government = { tribal_government }
+cultures = { [culture_1],[culture_2],[culture_3] }
+}
+
+### Comment [culture_group_2] is made up of [culture_4],[culture_5]
+duchy_male_tribal_[culture_group_2] = {
+type = character
+tier = duchy
+gender = male
+government = { tribal_government }
+cultures = { [culture_4],[culture_5] }
+}
+</code></pre> 
+***
+* If there is names shared across different culture groups, do not group them. The whole structure is based upon culture groups. Doing this will not crash the mod but will make debugging a big issue. Therefore, It is not recommended to follow that method. Rather try to split them up even if it may cause repetition. 
+
