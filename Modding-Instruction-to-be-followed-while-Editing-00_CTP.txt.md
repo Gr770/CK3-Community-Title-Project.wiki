@@ -1,6 +1,6 @@
 ## This page details the structure of the file used in the mod along with modding instructions for better compatibility and organisation.
 
-Description of the structure present in <b> _00_CPT.txt_ </b> file with examples
+Description of the structure present in <b> _00_CTP.txt_ </b> file with examples
 
 Variables in '[  ]' bracket are to be filled out according to particulars of the flavourisation
 
@@ -68,8 +68,7 @@ king_tribal_arabic_group_male = {
         culture_group = { arabic_group }
 }
 </code></pre> 
-This code block is valid even though skips over the culture, religion and faith variables
-
+This code block is valid even though skips over the culture, religion and faith variables. Do NOT forget the _group in culture group descriptions (i.e. { arabic } for { arabic_group } would not work in the example)!
 
 ***
 ## Title Type
@@ -99,7 +98,7 @@ duchy_tribal_saxon = {
         cultures = { saxon }
 }
 </code></pre> 
-This code block is valid even though skips over the culture_group, faith and religion variables
+This code block is valid even though skips over the culture_group, faith and religion variables. Same as above for _group.
 
 ***
 ### Priority Allocation
@@ -143,12 +142,12 @@ baron_[government_type]_[independent] : 7
 baron_[government_type]_[culture]_[faith]_[independent] : 12  
 </code></pre> 
 
-The priority values for special titles is usually 300, it's used very sporadic and shouldn't be a problem
+The priority values for special titles is usually 300, it's used very sporadic and shouldn't be a problem.
 
 Please understand the priority is a very fickle system. There can be instances where an independent culture group definition can have the same as an cultures definition due to how the system works. This might cause problems. The above detailed system is just a guideline, please use your own judgement based on the system to make sure there are no errors.
 
 ***
-Outliers in Paradox Game Folder 
+Outliers in Paradox Game Folder [1.0.3]
 
 * duke_feudal_female_hausan_independent
 * count_feudal_female_hausan_independent
@@ -159,11 +158,11 @@ Outliers in Paradox Game Folder
 ***
 ### Guidelines followed for Grouping of Cultures that share Titles
 
-There may be many instances where a title will be shared among culture that are usually in the same cultural groups. Rarely, it may even be shared across cultural group. This section outlines a system of naming conventions to be followed in those scenarios for compatibility reasons. These conventions are based on the priority system detailed above and assume you are following those guidelines
+There may be many instances where a title will be shared among culture that are usually in the same culture groups. Rarely, it may even be shared across cultural group. This section outlines a system of naming conventions to be followed in those scenarios for compatibility reasons. These conventions are based on the priority system detailed above and assume you are following those guidelines
 
-There may three type of issues you may run into 
+There may three type of issues you may run into:
 
-* If there is only one repeating title shared among all of the <cultural group>, you just define it directly by the [cultural_group] name directly. Looks like this
+* If there is only one repeating title shared among all of the <culture group>, you just define it directly by the [culture_group] name directly. Looks like this
 
 <pre><code>
 duchy_male_tribal_[culture_group] = {
@@ -175,7 +174,7 @@ culture_groups = { [culture_group] }
 }
 </code></pre> 
 ***
-* If there is only one repeating title shared among all of the <cultural group> except for a few cultures (lets say [culture_1] and [culture_2]). Then you can define the ,cultural_group> followed by the [culture_1> and [culture_2]. Following the priority system outlined above will make sure the [culture_1] and [culture_2] takes precedence over [culture_group]. This need not be restricted to 2 cultures and can be as many as you like.
+* If there is only one repeating title shared among all of the <cultural group> except for a few cultures (lets say [culture_1] and [culture_2]). Then you can define the [culture_group] followed by the [culture_1] and [culture_2]. Following the priority system outlined above will make sure the [culture_1] and [culture_2] takes precedence over [culture_group]. This need not be restricted to 2 cultures and can be as many as you like.
 
 <pre><code>
 duchy_male_tribal_[culture_group] = {
@@ -225,5 +224,5 @@ cultures = { [culture_4],[culture_5] }
 }
 </code></pre> 
 ***
-* If there is names shared across different culture groups, do not group them. The whole structure is based upon culture groups. Doing this will not crash the mod but will make debugging a big issue. Therefore, It is not recommended to follow that method. Rather try to split them up even if it may cause repetition. 
+* If there is names shared across different culture groups, do not group them. The whole structure is based upon culture groups. Doing this will not crash the mod but will make debugging a big issue. Therefore, it is not recommended to follow that method. Rather try to split them up even if it may cause repetition.
 
