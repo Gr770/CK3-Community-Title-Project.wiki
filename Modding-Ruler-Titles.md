@@ -7,9 +7,9 @@
 
  rulertype_culture = {
 
-    type = character      (applied to "character" or landed title "title"       
+    type = character      (applied to "character" or landed title "title" )
      
- 	tier = kingdom        (Which tier would this apply to. barony, county, duchy, kingdom, or empire
+ 	tier = kingdom        (Which tier would this apply to. barony, county, duchy, kingdom, or empire)
 
     gender = male         (gender = male or female.    **Not used for landed titles**)
 
@@ -19,9 +19,9 @@
 
  	cultures = { french } (Which culture(s) to apply this to)
   
-    culture_groups = { frankish } (which culture group(s) to apply this too
+    culture_groups = { frankish } (which culture group(s) to apply this to)
 
- 	governments = { feudal_government tribal_government }  (government types to apply this to) 
+ 	governments = { feudal_government clan_government tribal_government }  (government types to apply this to) 
          (#Note: City holdings takes republic_government type and Church holdings take theocratic_government type)
 
 	top_liege = no    (Checks if conditions should be based on top holder or not. Always add top_liege = no for this project.)
@@ -37,4 +37,6 @@
 
 rulertype_culture:0 "Cool Guy"
 
+### Feudal and clan governments
 
+It is currently a convention to add clan_government whenever you add feudal_government.
