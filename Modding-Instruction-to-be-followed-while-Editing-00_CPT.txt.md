@@ -34,7 +34,7 @@ The localization structure is mixture of various values that can be assigned. Th
 * [religion] = name of the religion used
 * [faith] = name of the faith used
 
-### Note: It is usually convention when defining cultures and faiths to skip over culture_group and religion as the culture/faith is unique anyway
+## Note: It is usually convention when defining cultures and faiths to skip over culture_group and religion as the culture/faith is unique anyway
 ***
 
 ## Character type
