@@ -10,7 +10,7 @@
 
 If you wish to Contribute, Please reach out to us through the Paradox forum.
 
-GitHub is only for technical discussion or bug reports. For Suggestions regarding cultural names please use the [Master Sheet](https://docs.google.com/spreadsheets/d/1h_FkusqaFE_uAw0n1HUPFTqg4Ojq8DZqt-sR0eFagyo/edit#gid=1746741827) or the [Paradox Forum](https://forum.paradoxplaza.com/forum/threads/ck3-community-title-project.1415003/)
+GitHub is only for technical discussions or bug reports. For Suggestions regarding cultural names please use the [Master Sheet](https://docs.google.com/spreadsheets/d/1h_FkusqaFE_uAw0n1HUPFTqg4Ojq8DZqt-sR0eFagyo/edit#gid=1746741827) or the [Paradox Forum](https://forum.paradoxplaza.com/forum/threads/ck3-community-title-project.1415003/)
 
 ***
 ## Guidelines for Contributors
