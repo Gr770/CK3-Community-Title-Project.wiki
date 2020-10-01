@@ -127,7 +127,8 @@ Additions based on condition. These do not depend on the number of additions wit
                   priority + 1 if <religion> is already specified   
 [independent]   : priority + 1   
 </code></pre> 
-For other conditions, like [only_holder],[special],[gender] etc. there are no changes to priority   
+
+For other conditions, like [only_holder], [special], [gender] etc. there are formally no changes to priority; note, however, that, when [only_holder] is used to distinguish holders and consorts, it _does_ get priority+1 relative to the consort title.
 
 #### Examples 
 <pre><code>
@@ -147,7 +148,7 @@ The priority values for special titles is usually 300, it's used very sporadic a
 Please understand the priority is a very fickle system. There can be instances where an independent culture group definition can have the same as an cultures definition due to how the system works. This might cause problems. The above detailed system is just a guideline, please use your own judgement based on the system to make sure there are no errors.
 
 ***
-Outliers in Paradox Game Folder [1.0.3]
+Outliers in Paradox Game Folder [1.1.2]
 
 * duke_feudal_female_hausan_independent
 * count_feudal_female_hausan_independent
@@ -202,7 +203,7 @@ cultures = { [culture_2] }
 }
 </code></pre> 
 ***
-* If there is more than repeating title shared among all of the <cultural group>. For example, [culture_1],[culture_2],[culture_3] share one title while [culture_4] and [culture_5] share another. Then you can define the new [cultural_group_1],[culture_group_2] where these can defined in comments for clarification. This need not be restricted to this, you can add individual cultures beyond this.
+* If there is more than repeating title shared among all of the <cultural group>. For example, [culture_1],[culture_2],[culture_3] share one title while [culture_4] and [culture_5] share another. Then you can define the new [cultural_group_1],[culture_group_2] where these can defined in comments for clarification. This need not be restricted to this, you can add individual cultures beyond this as above.
 
 <pre><code>
 ### Comment [culture_group_1] is made up of [culture_1],[culture_2],[culture_3] 
