@@ -16,7 +16,7 @@ The Paradox defined variables that can be assigned are listed below. Please keep
 * **cultures**: culture of the character/title
 * **religion**: religion of the character/title
 * **faith**: faith of the character/title
-* **only_ruler**: Decides whether to apply title only to holder and not his spouse. Can take values of `yes` or `no`
+* **only_holder**: Decides whether to apply title only to holder and not his spouse. Can take values of `yes` or `no`
 * **only_independent**: Decides whether to apply title only to independent ruler (no liege). Can take values of `yes` or `no`
 * **top_liege**: Decides whether to Check conditions of culture and religion based on top_liege or current character/title. Can take values of `yes` or `no`
 * **priority**: Number to resolve clashes of similar definitions. The higher number takes prio over lower. A system for this is discussed further down.
