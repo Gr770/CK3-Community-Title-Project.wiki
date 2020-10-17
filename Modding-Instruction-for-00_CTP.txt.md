@@ -108,11 +108,12 @@ The system follows a method of increasing the priority value based on the additi
 
 Base priority values based on tier of title/holding  
 
-* barony  : 5 
-* county  : 18  
-* duchy   : 25  
-* kingdom : 45  
-* empire  : 100  
+* barony  : 100 
+* county  : 110 
+* duchy   : 120
+* prince/queen mother 130 
+* kingdom : 140  
+* empire  : 150  
 
 Additions based on condition. These do not depend on the number of additions within that condition.
 <pre><code>
