@@ -127,9 +127,12 @@ Additions based on condition. These do not depend on the number of additions wit
                      (or)   
                   priority + 1 if [religion] is already specified   
 [independent]   : priority + 1   
+[only_holder]   : priority + 1 if there is a non-holder type defined, otherwise no changes
 </code></pre> 
 
-For other conditions, like [only_holder], [special], [gender] etc. there are formally no changes to priority; note, however, that, when [only_holder] is used to distinguish holders and consorts, it _does_ get priority+1 relative to the consort title.
+For other conditions, like [special], [gender] etc. there are formally no changes to priority.
+
+Note: For special titles, like prince_ruler and queen_mother, the priority should be increased by +1 based on the tier. This is done because those titles can apply to multiple tiers.
 
 #### Examples 
 <pre><code>
