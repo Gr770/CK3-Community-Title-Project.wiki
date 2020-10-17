@@ -121,11 +121,11 @@ Additions based on condition. These do not depend on the number of additions wit
 [culture_group] : priority + 1  
 [culture]       : priority + 2   
                      (or)    
-                  priority + 1 if <culture_group> is already specified    
+                  priority + 1 if [culture_group] is already specified    
 [religion]      : priority + 1   
 [faith]         : priority + 2    
                      (or)   
-                  priority + 1 if <religion> is already specified   
+                  priority + 1 if [religion] is already specified   
 [independent]   : priority + 1   
 </code></pre> 
 
