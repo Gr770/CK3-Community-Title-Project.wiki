@@ -1,17 +1,17 @@
-    While flavorization has expanded what you can localize for many characters, the use is still somewhat limited. Sometimes you’ll want to use other triggers that aren’t available through basic flavorization or you’ll want to use more priority space. Fear not, you can use custom localization to extended localization!
+While flavorization has expanded what you can localize for many characters, the use is still somewhat limited. Sometimes you’ll want to use other triggers that aren’t available through basic flavorization or you’ll want to use more priority space. Fear not, you can use custom localization to extended localization!
 
      I’ll be using CTP’s Irish Kings and Kingdoms localization as the example today, I will also be showing our mod’s most complex custom loc at the end so you can see what you can do with it.
 
-`king_male_goidelic_group = {
-    type = character
-    gender = male
-    special = holder
-    priority = 142
-    tier = kingdom
-    culture_groups = { goidelic_group }
-    governments = { feudal_government clan_government tribal_government }
-    top_liege = no
-}
+`king_male_goidelic_group = {`
+    `type = character`
+    `gender = male`
+    `special = holder`
+    `priority = 142`
+    `tier = kingdom`
+    `culture_groups = { goidelic_group }`
+    `governments = { feudal_government clan_government tribal_government }`
+    `top_liege = no`
+`}`
 king_female_goidelic_group = {
     type = character
     gender = female
