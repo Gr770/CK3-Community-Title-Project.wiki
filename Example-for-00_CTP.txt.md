@@ -177,7 +177,7 @@ barony_anglo_saxon = {
 	tier = barony
 	priority = 8
 	cultures = { anglo_saxon }
-	governments = { feudal_government clan_government tribal_government }
+	holding = castle_holding
 	top_liege = no
 }
 county_feudalclan_anglo_saxon = {
