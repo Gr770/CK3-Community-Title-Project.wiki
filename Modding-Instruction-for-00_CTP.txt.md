@@ -20,6 +20,7 @@ The Paradox defined variables that can be assigned are listed below. Please keep
 * **only_independent**: Decides whether to apply title only to independent ruler (no liege). Can take values of `yes` or `no`
 * **top_liege**: Decides whether to Check conditions of culture and religion based on top_liege or current character/title. Can take values of `yes` or `no`
 * **priority**: Number to resolve clashes of similar definitions. The higher number takes prio over lower. A system for this is discussed further down.
+* **holding**: Braony Only. Used to define the name of the town, temple, castle, or tribe.
 #### Note : variables can be skipped over if no conditions apply i.e, is generic type. Please be aware that non-specific/blanket definitions might cause performance issues.
 ***
 There are two types of flavourizations, one for the Character and another for the Title.
