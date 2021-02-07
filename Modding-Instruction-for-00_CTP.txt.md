@@ -63,7 +63,7 @@ king_tribal_arabic_group_male = {
 	gender = male
 	special = holder
 	tier = kingdom
-	priority = 46
+	priority = 143
 	top_liege = no
 	governments = { tribal_government }
         culture_group = { arabic_group }
@@ -94,7 +94,7 @@ duchy_tribal_saxon = {
 	type = title
 	tier = duchy
 	top_liege = no
-	priority = 26
+	priority = 123
 	governments = { tribal_government }
         cultures = { saxon }
 }
@@ -137,15 +137,15 @@ Note: For special titles, like prince_ruler and queen_mother, the priority shoul
 
 #### Examples 
 <pre><code>
-baron_[government_type] : 6  
-baron_[government_type]_[culture_group] : 7  
-baron_[government_type]_[culture_group]_[culture] : 8   
-baron_[government_type]_[culture] : 8    
-baron_[government_type]_[religions] : 7       
-baron_[government_type]_[religions]_[faith] : 8    
-baron_[government_type]_[faith] : 8
-baron_[government_type]_[independent] : 7  
-baron_[government_type]_[culture]_[faith]_[independent] : 12  
+baron_[government_type] : 101  
+baron_[government_type]_[culture_group] : 102  
+baron_[government_type]_[culture_group]_[culture] : 103   
+baron_[government_type]_[culture] : 103    
+baron_[government_type]_[religions] : 102       
+baron_[government_type]_[religions]_[faith] : 103    
+baron_[government_type]_[faith] : 103
+baron_[government_type]_[independent] : 102  
+baron_[government_type]_[culture]_[faith]_[independent] : 104  
 </code></pre> 
 
 The priority values for special titles is usually 300, it's used very sporadic and shouldn't be a problem.
